@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gurr Brothers Roofing — Roof repair in Nampa, Idaho</title>
+<meta name="description" content="Roof repair, tarping and inspection in Nampa, Idaho. HAAG-certified crew, free estimates, and the phone is answered at any hour. Call 208-391-2830.">
+<link rel="preload" href="fonts/d.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:'D';src:url('fonts/d.woff2') format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:'B';src:url('fonts/b.woff2') format('woff2');font-weight:100 900;font-display:swap}
+:root{
+  --bg:#f5f6f6; --ink:#16232e; --soft:#5b6a76; --rule:#d7dde1; --hard:#16232e;
+  --accent:#f2c230; --on-accent:#16232e; --panel:#16232e; --panel-ink:#eef1f2;
+  --step:clamp(20px,4vw,28px);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'B',system-ui,sans-serif;font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 var(--step)}
+h1,h2,.num,.brand,.cta{font-family:'D',Georgia,serif}
+.top{display:flex;align-items:baseline;justify-content:space-between;gap:16px;padding:16px 0;border-bottom:1px solid var(--hard);flex-wrap:wrap}
+.brand{font-weight:700;font-size:19px;letter-spacing:-.3px;text-decoration:none;line-height:1.1;text-transform:none}
+.brand em{display:block;font-style:normal;font-weight:400;font-size:13px;letter-spacing:.2px;color:var(--soft);margin-top:4px;text-transform:none}
+.top-right{font-family:'D',Georgia,serif;font-size:13.5px;color:var(--soft);letter-spacing:.2px}
+.top-right b{color:var(--ink);font-weight:700}
+.hero{display:grid;grid-template-columns:1fr;gap:0;align-items:stretch}
+.hero-text{padding:34px 0 26px}
+h1{font-size:clamp(34px,6.4vw,58px);line-height:1.03;letter-spacing:-.9px;font-weight:700;margin:0 0 26px;max-width:15ch;text-transform:none}
+.lede{font-size:19px;color:var(--soft);margin:0 0 28px;max-width:46ch}
+.call{display:block;border-top:2px solid var(--hard);padding-top:14px;text-decoration:none;max-width:420px}
+.call .lbl{display:block;font-size:15px;color:var(--soft);margin-bottom:7px;font-style:normal}
+.call .num{font-size:clamp(32px,7.6vw,46px);font-weight:700;letter-spacing:-1.2px;line-height:1;color:var(--ink);border-bottom:3px solid var(--accent);padding-bottom:6px;display:inline-block}
+.call:hover .num{color:var(--accent)}
+.also{font-size:15.5px;color:var(--soft);margin:14px 0 0;max-width:40ch}
+.also a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:3px}
+.hero-photo{display:flex;flex-direction:column;margin:0 0 0 calc(-1 * var(--step));margin-right:calc(-1 * var(--step));min-height:0}
+.hero-photo img{width:100%;flex:1 1 auto;min-height:300px;max-height:560px;object-fit:cover;object-position:50% 45%}
+.hero-photo figcaption{font-size:13px;color:var(--soft);padding:8px var(--step) 0;font-style:italic;order:2}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--hard);border-bottom:1px solid var(--rule);margin:0}
+.facts div{padding:16px 18px 16px 0;border-right:1px solid var(--rule)}
+.facts div:last-child{border-right:0;padding-right:0}
+.facts dt{font-size:14px;color:var(--soft);margin:0 0 3px;font-family:'B',system-ui,sans-serif}
+.facts dd{margin:0;font-family:'D',Georgia,serif;font-weight:700;font-size:17px;letter-spacing:-.2px;text-transform:none}
+section{padding:44px 0 0}
+h2{font-size:clamp(22px,3.4vw,28px);letter-spacing:-.4px;font-weight:700;margin:0 0 20px;text-transform:none}
+.rows{margin:0;border-top:1px solid var(--rule)}
+.rows > div{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.6fr);gap:6px 32px;padding:15px 0;border-bottom:1px solid var(--rule)}
+.rows dt{font-family:'D',Georgia,serif;font-weight:700;font-size:17.5px;letter-spacing:-.2px}
+.rows dd{margin:0;color:var(--soft);font-size:16.5px}
+.ticks{margin:0;padding:0;list-style:none;border-top:1px solid var(--rule)}
+.ticks li{display:grid;grid-template-columns:26px 1fr;gap:4px 14px;padding:18px 0;border-bottom:1px solid var(--rule)}
+.ticks li b{grid-column:2;font-family:'D',Georgia,serif;font-weight:700;font-size:17.5px}
+.ticks li span{grid-column:2;color:var(--soft);font-size:16.5px}
+.ticks li::before{content:"✓";grid-row:1/3;color:var(--accent);font-size:17px;line-height:1.4}
+.where{margin:0;border-top:1px solid var(--rule)}
+.where div{display:flex;justify-content:space-between;gap:20px;align-items:baseline;padding:14px 0;border-bottom:1px solid var(--rule);flex-wrap:wrap}
+.where dt{font-size:16px;color:var(--soft)}
+.where dd{margin:0;font-family:'D',Georgia,serif;font-weight:700;font-size:17px;text-align:right}
+.close{margin:48px 0 0;background:var(--panel);color:var(--panel-ink);padding:36px var(--step)}
+.close h2{color:var(--panel-ink);margin-bottom:10px}
+.close p{margin:0 0 18px;opacity:.82;max-width:44ch}
+.close .cta{display:inline-block;background:var(--accent);color:var(--on-accent);text-decoration:none;font-weight:700;font-size:clamp(22px,4.4vw,30px);letter-spacing:-.6px;padding:14px 20px;text-transform:none}
+.close .cta:hover{filter:brightness(1.08)}
+.close small{display:block;margin-top:14px;opacity:.62;font-size:14px}
+footer{padding:34px 0 96px;font-size:14px;color:var(--soft)}
+footer .fp{font-family:'D',Georgia,serif;font-weight:700;color:var(--ink)}
+footer a{color:var(--ink)}
+.note{margin:16px 0 0;padding-top:14px;border-top:1px solid var(--rule);font-size:12.5px;max-width:72ch;line-height:1.5}
+.chips{display:flex;gap:8px;margin:0 0 22px}
+.chips i{width:52px;height:14px;display:block;border:1px solid rgba(0,0,0,.12)}
+.offices{display:grid;grid-template-columns:1fr 1fr;gap:0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.offices div{padding:18px 22px 18px 0;border-right:1px solid var(--rule)}
+.offices div:last-child{border-right:0;padding-left:22px}
+.offices b{display:block;font-family:'D',Georgia,serif;font-size:17px;margin-bottom:4px}
+.offices span{color:var(--soft);font-size:15.5px}
+.band{background:var(--accent);color:var(--on-accent);display:flex;gap:10px;align-items:center;justify-content:center;padding:9px 16px;text-align:center;font-family:'D',Georgia,serif;font-size:13.5px;font-weight:700;letter-spacing:.2px;text-decoration:none}
+.band:hover{filter:brightness(1.05)}
+.callbar{display:none}
+@media(max-width:760px){
+  .facts{grid-template-columns:1fr;border-bottom:1px solid var(--rule)}
+  .facts div{border-right:0;border-bottom:1px solid var(--rule);padding:12px 0}
+  .facts div:last-child{border-bottom:0}
+  .rows > div{grid-template-columns:1fr;gap:3px}
+  .where div{flex-direction:column;gap:2px}
+  .where dd{text-align:left}
+  .offices{grid-template-columns:1fr}
+  .offices div{border-right:0;border-bottom:1px solid var(--rule);padding:16px 0}
+  .offices div:last-child{border-bottom:0;padding-left:0}
+  .hero-photo img{min-height:260px;max-height:360px}
+  .callbar{display:block;position:fixed;left:0;right:0;bottom:0;z-index:9;background:var(--panel);border-top:1px solid var(--rule)}
+  .callbar a{display:flex;align-items:center;justify-content:center;gap:10px;min-height:58px;color:var(--panel-ink);text-decoration:none;font-family:'D',Georgia,serif;font-weight:700;font-size:19px;letter-spacing:-.2px}
+  .callbar span{font-family:'B',system-ui,sans-serif;font-weight:400;font-size:14px;opacity:.7}
+}
+@media(min-width:900px){
+  .hero{grid-template-columns:1.05fr .95fr}
+  .hero-text{padding:52px 44px 44px 0}
+  .hero-photo{margin-right:calc(-1 * max(var(--step), (100vw - 1120px)/2))}
+  .hero-photo img{min-height:0;max-height:640px}
+  .hero.flip{grid-template-columns:.95fr 1.05fr}
+  .hero.flip .hero-text{order:2;padding:52px 0 44px 44px}
+  .hero.flip .hero-photo{order:1;margin-right:0;margin-left:calc(-1 * max(var(--step), (100vw - 1120px)/2))}
+  .close{padding:40px 44px}
+}
+
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+</style>
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": "RoofingContractor",
+ "name": "Gurr Brothers Roofing",
+ "telephone": "+1-208-391-2830",
+ "email": "contact@gurrbrothersroofing.com",
+ "url": "https://gurrbrothersroofing.com/nampa/",
+ "address": {
+  "@type": "PostalAddress",
+  "addressLocality": "Nampa",
+  "addressRegion": "ID",
+  "addressCountry": "US",
+  "streetAddress": "3773 E Comstock Ave",
+  "postalCode": "83687"
+ },
+ "areaServed": [
+  {
+   "@type": "City",
+   "name": "Nampa"
+  }
+ ]
+}</script>
+</head>
+<body>
+<a class="band" href="tel:+12083912830">Roof leaking now? The phone is answered at any hour. Call 208-391-2830</a><div class="wrap">
+  <header class="top">
+    <a class="brand" href="#top">Gurr Brothers Roofing<em>Nampa, Idaho</em></a>
+    <div class="top-right"><b>208-391-2830</b> &nbsp;·&nbsp; Answered 24/7</div>
+  </header>
+
+  <div class="hero" id="top">
+    <div class="hero-text">
+      <h1>A leak does not wait until morning</h1>
+      <p class="lede">Roof repair, tarping and inspection in Nampa, from a HAAG-certified crew. The phone is answered at any hour, and estimates are free.</p>
+      <a class="call" href="tel:+12083912830">
+        <span class="lbl">Call, any hour</span>
+        <span class="num">208-391-2830</span>
+      </a>
+      <p class="also">Or email <a href="mailto:contact@gurrbrothersroofing.com?subject=Roof%20repair">contact@gurrbrothersroofing.com</a>. 3773 E Comstock Ave, Nampa.</p>
+    </div>
+    <figure class="hero-photo">
+      <img src="img/hero.jpg" alt="A roofer working on a house roof">
+      <figcaption>Image from gurrbrothersroofing.com.</figcaption>
+    </figure>
+  </div>
+
+  <dl class="facts">
+    <div><dt>Phone</dt><dd>Answered 24/7</dd></div>
+    <div><dt>Crew</dt><dd>HAAG certified</dd></div>
+    <div><dt>Estimates</dt><dd>Free, no obligation</dd></div>
+  </dl>
+
+  <section>
+    <h2>What we do</h2>
+    <dl class="rows">
+      <div><dt>Roof repairs</dt><dd>Leaks, damaged shingles and the rest of it, fixed before the water gets further in.</dd></div>
+      <div><dt>Roof tarping</dt><dd>A temporary cover over a damaged roof, to keep the weather out until the repair.</dd></div>
+      <div><dt>Roof inspections</dt><dd>A full look at the roof and everything on it, and what was actually found.</dd></div>
+      <div><dt>Roof installation</dt><dd>A new roof, and a solar discount if panels go on at the same time.</dd></div>
+    </dl>
+  </section>
+
+  <section>
+    <h2>Where we work</h2>
+    <dl class="where">
+      <div><dt>Office</dt><dd>3773 E Comstock Ave, Nampa, ID 83687</dd></div>
+      <div><dt>Phone</dt><dd>208-391-2830, answered 24/7</dd></div>
+      <div><dt>Email</dt><dd>contact@gurrbrothersroofing.com</dd></div>
+      <div><dt>Estimates</dt><dd>Free, no obligation</dd></div>
+    </dl>
+    <p class="also" style="margin-top:18px">Nampa and the streets around it. If you are not sure whether you are in range, call and ask.</p>
+  </section>
+
+  <div class="close">
+    <h2>The phone is answered at any hour.</h2>
+    <p>Repairs, tarping and inspections across Nampa, from a HAAG-certified crew.</p>
+    <a class="cta" href="tel:+12083912830">Call 208-391-2830</a>
+    <small>Free estimates, no obligation. Call 208-391-2830.</small>
+  </div>
+
+  <footer>
+    <div class="fp">Gurr Brothers Roofing · 3773 E Comstock Ave, Nampa, ID 83687</div>
+    <div><a href="tel:+12083912830">208-391-2830</a> · <a href="mailto:contact@gurrbrothersroofing.com">contact@gurrbrothersroofing.com</a></div>
+    <p class="note">A sample page made for Gurr Brothers Roofing, not requested by the business. Details and images come from their own public website, checked December 2026. Not affiliated with the business; the page comes down on request.</p>
+  </footer>
+</div>
+
+<div class="callbar">
+  <a href="tel:+12083912830">Call 208-391-2830 <span>Answered 24/7</span></a>
+</div>
+</body>
+</html>
